@@ -75,8 +75,8 @@ h1 {
   max-width: 90%;
   white-space: pre-wrap;
   text-align: left;
-  max-height: 300px;           /* limita la altura del bloque */
-  overflow: auto;             /* añade scrollbar si es muy grande */
+  max-height: 300px;           
+  overflow: auto;             
 }
 
 .error {
@@ -102,11 +102,124 @@ h1 {
   align-items: center;
 }
 
-.right-col {
+.center-col {
   flex: 1;
-  text-align: right;
+  text-align: center;
   display: flex;
   flex-direction: column;
   gap: 1rem;
   align-items: center;
 }
+
+.right-col {
+  flex: 1;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  align-items: center;
+}
+
+.mode-switch {
+  display: flex;
+  gap: 2rem;
+  margin-bottom: 1rem;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 1rem 1.5rem;
+  border-radius: 10px;
+  backdrop-filter: blur(10px);
+}
+
+.mode-switch label {
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.mode-switch input[type="radio"] {
+  cursor: pointer;
+  width: 18px;
+  height: 18px;
+}
+
+select,
+input[type="number"] {
+  padding: 0.75rem;
+  font-size: 1rem;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.9);
+  color: #333;
+  transition: all 0.3s ease;
+  min-width: 200px;
+}
+
+select:focus,
+input[type="number"]:focus {
+  outline: none;
+  border-color: #ff6b6b;
+  box-shadow: 0 0 8px rgba(255, 107, 107, 0.3);
+}
+
+.coords-inputs {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.coords-inputs > div {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.coords-inputs label {
+  color: white;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.weather-result {
+  background: rgba(255, 255, 255, 0.15);
+  color: white;
+  padding: 1.5rem 2rem;
+  margin-top: 1.5rem;
+  border-radius: 12px;
+  backdrop-filter: blur(10px);
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  min-width: 280px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+}
+
+.weather-result p {
+  font-size: 1.2rem;
+  margin: 0.75rem 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.weather-result strong {
+  font-weight: 600;
+}
+
+.boton:disabled {
+  background-color: #aaa;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.boton:disabled:hover {
+  transform: none;
+  background-color: #aaa;
+}
+

@@ -1,7 +1,6 @@
 import React from 'react'
 
-
-const Loading = () => (
+const Loading: React.FC = () => (
   <div className="loading">
     <div className="spinner" />
     <span>Cargando...</span>
